@@ -10,6 +10,8 @@
 
 第一次拖球或点按游戏按钮后，背景音乐开始播放。右上角的喇叭控制静音，暂停菜单中可以分别调节音乐和音效。得星时会听到清脆的玻璃碰击声。
 
-配乐改编自传统舞曲 [College Hornpipe](https://www.ibiblio.org/fiddlers/CO_COLL.htm)，采用 1884 年《The Athole Collection》的谱本，在浏览器内合成，未使用第三方录音。
+配乐改编自传统舞曲 [College Hornpipe](https://www.ibiblio.org/fiddlers/CO_COLL.htm)，采用 1884 年《The Athole Collection》的谱本，在浏览器内合成。
+
+通关时的欢呼和掌声剪自 Shane Vincent 在 GameSoundCon 2024 录制的 [Short Affirmative Cheer](https://freesound.org/people/ShangusBurger/sounds/764274/)（CC0）。调节「游戏音效」可以改变欢呼声的音量。
 
 需要支持 WebGL 2 和 WebAssembly 的浏览器。游戏在本机运行，最佳用球数和音量设置保存在当前浏览器中。
