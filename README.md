@@ -25,6 +25,8 @@
 
 第一次拖球或点按游戏按钮后，背景音乐开始播放。右上角的喇叭控制静音，暂停菜单中可以分别调节音乐和音效。得星时会听到清脆的玻璃碰击声。
 
+弹珠掉进海里时会听到一声低沉的「扑通」，随后是水花和水滴声。积木落水声更轻。回放也能听到落水声，拖动进度条时保持安静。
+
 配乐改编自传统舞曲 [College Hornpipe](https://www.ibiblio.org/fiddlers/CO_COLL.htm)，采用 1884 年《The Athole Collection》的谱本，在浏览器内合成。
 
 发球力度越大，撞击越厚重，破风声越低沉。发球声经过剪辑混音，采用三段 CC0 录音，包括 purchasing102 的 [SoccerBallKick](https://freesound.org/people/purchasing102/sounds/521825/)、zmobie 的 [Basketball 3](https://freesound.org/people/zmobie/sounds/319785/) 和 zapsplat.com 的 [Fast whoosh](https://freesound.org/people/zapsplat.com/sounds/719636/)。
