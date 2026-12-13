@@ -12,6 +12,8 @@
 
 配乐改编自传统舞曲 [College Hornpipe](https://www.ibiblio.org/fiddlers/CO_COLL.htm)，采用 1884 年《The Athole Collection》的谱本，在浏览器内合成。
 
-通关时会听到彩纸声、欢呼和这支舞曲最后两小节的改编。彩纸声音源为 RandomWizKid 的 [echopop](https://freesound.org/people/RandomWizKid/sounds/706118/)，欢呼和掌声剪自 Shane Vincent 在 GameSoundCon 2024 录制的 [Short Affirmative Cheer](https://freesound.org/people/ShangusBurger/sounds/764274/)，两者均为 CC0。用完弹珠仍未过关时，会听到轻快的回弹声。结算提示的音量由「游戏音效」控制。
+发球力度越大，撞击越厚重，破风声越明显。发球声经过剪辑混音，采用三段 CC0 录音，包括 purchasing102 的 [SoccerBallKick](https://freesound.org/people/purchasing102/sounds/521825/)、zmobie 的 [Basketball 3](https://freesound.org/people/zmobie/sounds/319785/) 和 zapsplat.com 的 [Fast whoosh](https://freesound.org/people/zapsplat.com/sounds/719636/)。
+
+通关时会听到彩纸声、欢呼和这支舞曲最后两小节的改编。彩纸声音源为 RandomWizKid 的 [echopop](https://freesound.org/people/RandomWizKid/sounds/706118/)，欢呼和掌声剪自 Shane Vincent 在 GameSoundCon 2024 录制的 [Short Affirmative Cheer](https://freesound.org/people/ShangusBurger/sounds/764274/)，两者均为 CC0。用完弹珠仍未过关时，会听到一小段柔和的木琴声，取自同首舞曲的第二段开头。结算提示的音量由「游戏音效」控制。
 
 需要支持 WebGL 2 和 WebAssembly 的浏览器。游戏在本机运行，最佳用球数和音量设置保存在当前浏览器中。
